@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Dontscrol</string>
+    <string name="accessibility_service_description">Counts vertical swipes in monitored short-form video apps without reading screen content.</string>
+</resources>
